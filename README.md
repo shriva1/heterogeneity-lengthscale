@@ -22,7 +22,7 @@ Data files are **not** included here – see link below
 
 
 
-Download the data files from Zenodo: \[Zenodo DOI: [10.5281/zenodo.15870101](https://doi.org/10.5281/zenodo.15870101)]
+Download the data files from Zenodo: [Zenodo Repository](https://doi.org/10.5281/zenodo.15870101)
 
 
 
@@ -40,7 +40,7 @@ For Jupyter Notebooks: Open code\_files/'....'.ipynb and run the cells step-by-s
 
 
 
-For required python libraries, refer to requirements.txt
+For required Python libraries, refer to requirements.txt
 
 
 
@@ -48,7 +48,7 @@ For required python libraries, refer to requirements.txt
 
 
 
-All datasets and images used in this project are hosted at Zenodo: https://doi.org/10.5281/zenodo.15870101
+All datasets and images used in this project are hosted at Zenodo: [Zenodo Repository](https://doi.org/10.5281/zenodo.15870101)
 
 
 
