@@ -3,7 +3,7 @@
 
 
 This repository contains code for analyzing optical data of NMC cathodes using Jupyter notebooks and Python scripts. All datasets (Excel files, images) are available separately on Zenodo.
-
+Please refer to ["On the Scale of Heterogeneity in Composite Electrodes of Batteries"](https://doi.org/10.1073/pnas.2520136122) to read more about this work.
 
 
 #### **Contents**
